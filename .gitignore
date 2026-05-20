@@ -1,0 +1,37 @@
+# Large directories
+data/
+checkpoints/
+outputs/
+third_party/
+
+# Logs
+*.log
+download.log
+setup.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+*.so
+
+# Environment
+.env
+*.env
+wandb/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

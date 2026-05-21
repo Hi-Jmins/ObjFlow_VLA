@@ -4,7 +4,7 @@ source /root/miniconda3/etc/profile.d/conda.sh
 conda activate openvla-oft
 
 export MUJOCO_GL=egl
-export CUDA_VISIBLE_DEVICES=3
+export CUDA_VISIBLE_DEVICES=7
 
 cd /root/workspace/ObjFlow_VLA/third_party/openvla-oft
 
